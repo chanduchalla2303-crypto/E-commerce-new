@@ -1,0 +1,128 @@
+body{
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(237, 240, 243);
+}
+
+header {
+ background-color: #222;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+nav a{
+  color: white;
+  text-decoration: none;
+  margin: 0px 20px;
+  font-size: 20px;
+}
+
+
+#user-display {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-weight: bold;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #222;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+.content {
+  text-align: center;
+  padding-top: 140px;
+  padding-bottom: 50px;
+  background: linear-gradient(to right, rgb(0, 255, 208), lightblue);
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  background-color: white;
+  color: blue;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.highlights {
+  background: lightblue;
+  padding: 30px;
+  margin: 60px auto;
+  width: 80%;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.highlights h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.highlights ul {
+  list-style: none;
+}
+
+.highlights ul li {
+  font-size: 18px;
+  padding: 8px 0;
+}
+.content {
+  text-align: center;
+  padding-top: 140px;
+  padding-bottom: 50px;
+  background: linear-gradient(to right, rgb(255, 174, 0), lightblue);
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  background-color:white;
+  color: blue;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.product{
+  background: rgb(137, 241, 229);
+  border-radius: 10px;
+  padding: 15px;
+  width:200px;
+  text-align: center;
+}
+.product img{
+  height:150px;
+  width:150px;
+  border-radius: 10px;
+}
+.products{
+  background-color: lightskyblue;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  padding:120px;
+  gap:20px;
+}
+button{
+  background-color: #631258;
+  border: none;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
